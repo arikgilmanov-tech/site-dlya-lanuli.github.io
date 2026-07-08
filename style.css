@@ -1,0 +1,68 @@
+body {
+  font-family: 'Comic Sans MS', cursive;
+  background-color: #fff0f5;
+  text-align: center;
+  padding: 40px;
+  color: #333;
+}
+
+h1 {
+  color: #8b008b;
+  text-shadow: 1px 1px 2px white;
+}
+
+img {
+  max-width: 300px;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+p {
+  font-size: 1.2em;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 18px;
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #db7093;
+  transform: scale(1.05);
+}
+
+#cat-sound {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #666;
+}
+
+.photo-card {
+  display: inline-block;
+  text-align: center;
+  max-width: 300px;
+  margin: 15px;
+}
+
+.caption {
+  font-size: 14px;
+  color: #555;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+.photo-card img {
+  transition: transform 0.3s ease;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.photo-card img:hover {
+  transform: scale(1.05);
+}
